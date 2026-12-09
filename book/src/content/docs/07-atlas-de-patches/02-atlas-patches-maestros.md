@@ -18,7 +18,7 @@ Bajo este rigor analítico, no se admiten conexiones ambiguas ni funciones impl�
 
 Las arquitecturas melódicas constituyen el núcleo tonal del sintetizador analógico. En esta categoría se exploran las dos grandes escuelas históricas (East Coast y West Coast), la modulación dinámica de fase forzada (*Hard Sync*) y la implementación de sistemas microtonales con calibración de precisión.
 
-### 1.1 Voz Sustractiva Canónica East Coast (VCO $\to$ VCF $\to$ VCA)
+### 1.1 Voz Sustractiva Canónica East Coast (VCO → VCF → VCA)
 
 La voz sustractiva clásica se fundamenta en la atenuación espectral progresiva de una forma de onda geométricamente densa mediante un filtro pasobajos resonante de cuatro polos (pendiente de $-24\text{ dB/oct}$), acoplado a un amplificador controlado por voltaje gobernado por una curva exponencial de ganancia:
 
@@ -65,7 +65,7 @@ La densidad armónica de la onda de diente de sierra decae a razón de $A_n = A_
 
 ---
 
-### 1.2 Voz Timbral West Coast (Triangle $\to$ Wavefolding $\to$ LPG dinámico)
+### 1.2 Voz Timbral West Coast (Triangle → Wavefolding → LPG dinámico)
 
 En contraposición a la atenuación sustractiva, la filosofía West Coast (Don Buchla) genera timbres complejos a partir de ondas armónicamente pobres (triangular o senoidal pura) mediante funciones de transferencia no lineales periódicas (*wavefolding*) y compuertas de paso bajo optoelectrónicas (*Low Pass Gate*, LPG):
 
@@ -607,7 +607,7 @@ El módulo Make Noise QPAS (Quad Peak Animation System) opera cuatro filtros de 
 
 ---
 
-### 4.4 Síntesis Espectral Bohlen-Pierce (FM en Ratios Impares $1:3:5:7$)
+### 4.4 Síntesis Espectral Bohlen-Pierce (FM en Ratios Impares 1:3:5:7)
 
 La escala Bohlen-Pierce divide la relación de tritave ($3:1$) en lugar de la octava tradicional ($2:1$) en 13 pasos logarítmicos iguales:
 

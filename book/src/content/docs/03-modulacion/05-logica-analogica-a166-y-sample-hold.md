@@ -26,7 +26,7 @@ El módulo **Doepfer A-166 Dual Logic Module** procesa dos señales binarias de 
 
 ---
 
-## 2. Lógica Analógica Continua: $\min(A, B)$ y $\max(A, B)$
+## 2. Lógica Analógica Continua: min(A, B) y max(A, B)
 
 Cuando las señales de entrada no son pulsos digitales binarios ($0\text{ V}$ o $+5\text{ V}$) sino voltajes analógicos continuos (como dos LFOs o dos envolventes), la lógica se implementa mediante redes de diodos de conmutación rápida:
 

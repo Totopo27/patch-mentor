@@ -23,7 +23,7 @@ Donde:
 
 ---
 
-## 2. Bandas Laterales y Funciones de Bessel ($J_n(I)$)
+## 2. Bandas Laterales y Funciones de Bessel (Jₙ(I))
 
 A diferencia de la modulación de amplitud (AM, que solo produce dos bandas laterales $f_c \pm f_m$), la modulación FM genera teóricamente una **infinidad de bandas laterales simétricas** espaciadas exactamente en múltiplos enteros de la frecuencia moduladora:
 
@@ -43,7 +43,7 @@ La amplitud individual de cada banda lateral de orden $n$ está gobernada por la
 
 ---
 
-## 3. Ratios Armónicos vs. Inarmónicos ($f_c : f_m$)
+## 3. Ratios Armónicos vs. Inarmónicos (portadora : moduladora)
 
 El carácter tímbrico de un sonido FM depende exclusivamente de la relación de frecuencias (*Ratio*) entre portadora y moduladora:
 

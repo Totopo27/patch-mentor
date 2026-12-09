@@ -9,7 +9,7 @@ Si el oscilador genera el material armónico crudo, el **Filtro Controlado por T
 
 ---
 
-## 1. Polos y Pendientes de Atenuación ($\text{dB/Oct}$)
+## 1. Polos y Pendientes de Atenuación (dB/Oct)
 
 La pendiente (*slope*) con la que un filtro atenúa las frecuencias más allá de su frecuencia de corte ($f_c$) depende del número de etapas reactivas (**polos**) en su topología de circuito:
 
@@ -41,7 +41,7 @@ El **Make Noise QPAS (*Quad Peak Animation System*)** expande la topología trad
 
 ---
 
-## 3. Resonancia y Auto-Oscilación ($1\text{ V/Oct}$)
+## 3. Resonancia y Auto-Oscilación (1 V/Oct)
 
 La resonancia se produce mediante una topología de bucle cerrado donde la señal filtrada en los polos centrales se muestrea, se atenúa/amplifica mediante el potenciómetro de *Q* o resonancia ($\beta$), y se inyecta nuevamente en contrafase o con desfase acumulado al sumador de entrada $(+)$:
 

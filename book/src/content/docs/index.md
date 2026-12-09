@@ -30,7 +30,7 @@ hero:
       <span class="card-badge">02</span>
       <h3>Rigor Microtonal y Matemático</h3>
     </div>
-    <p>Derivación analítica del estándar $1\text{ V/Oct}$, escalas $N$-EDO ($19, 31, 53\text{-EDO}$), afinación justa (<em>Just Intonation</em>) y control dinámico vía MIDI Tuning Standard (MTS).</p>
+    <p>Derivación analítica del estándar 1 V/Oct, escalas <em>N</em>-EDO (19-EDO, 31-EDO y 53-EDO), afinación justa (<em>Just Intonation</em>) y control dinámico vía MIDI Tuning Standard (MTS).</p>
   </div>
   <div class="landing-card">
     <div class="card-header">

@@ -21,7 +21,7 @@ $$\Delta \text{mV} = \text{cents} \cdot \frac{1000}{1200} = \text{cents} \cdot \
 ### 1.2 De Milivoltios a Cents
 $$\text{cents} = \text{mV} \cdot \frac{1200}{1000} = \mathbf{\text{mV} \cdot 1.2}$$
 
-### 1.3 De Ratio de Frecuencia ($f_2 / f_1$) a Cents
+### 1.3 De Ratio de Frecuencia (f₂ / f₁) a Cents
 $$\text{cents} = 1200 \cdot \log_2\left(\frac{f_2}{f_1}\right) = 1200 \cdot \frac{\ln(f_2 / f_1)}{\ln(2)}$$
 
 ### 1.4 De Cents a Ratio de Frecuencia
@@ -41,19 +41,19 @@ Ingresá un valor en cualquiera de los campos para calcular instantáneamente su
       <span class="field-hint">Centésimas de semitono</span>
     </div>
     <div class="converter-field">
-      <label for="calc-mv">Milivoltios ($\text{mV}$):</label>
+      <label for="calc-mv">Milivoltios (mV):</label>
       <input type="number" id="calc-mv" step="0.001" value="83.333" placeholder="Ej: 83.333" />
-      <span class="field-hint">Tensión 1V/Oct ($0.8333\text{ mV/cent}$)</span>
+      <span class="field-hint">Tensión a 1 V/Oct (0.8333 mV/cent)</span>
     </div>
     <div class="converter-field">
-      <label for="calc-ratio">Ratio Decimal ($f_2/f_1$):</label>
+      <label for="calc-ratio">Ratio Decimal (<em>f</em><sub>2</sub>/<em>f</em><sub>1</sub>):</label>
       <input type="number" id="calc-ratio" step="0.0001" value="1.0595" placeholder="Ej: 1.0595" />
       <span class="field-hint">Multiplicador de frecuencia</span>
     </div>
     <div class="converter-field">
-      <label for="calc-freq">Frecuencia resultante ($\text{Hz}$):</label>
+      <label for="calc-freq">Frecuencia resultante (Hz):</label>
       <input type="number" id="calc-freq" step="0.01" value="466.16" placeholder="Desde A4 = 440 Hz" />
-      <span class="field-hint">Relativo a $A_4 = 440\text{ Hz}$</span>
+      <span class="field-hint">Relativo a A<sub>4</sub> = 440 Hz</span>
     </div>
   </div>
 </div>
@@ -145,7 +145,7 @@ Valores ordenados desde el unísono hasta la octava, contrastando la afinación 
 
 ---
 
-## 4. Tabla de Pasos por Grado para Sistemas $N$-EDO
+## 4. Tabla de Pasos por Grado para Sistemas N-EDO
 
 Incremento exacto en milivoltios requerido por cada paso de cuantizador o tecla en los principales sistemas temperados:
 

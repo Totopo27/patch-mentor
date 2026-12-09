@@ -22,7 +22,7 @@ La afinación justa suena celestial en la tonalidad de reposo. Sin embargo, al m
 
 ---
 
-## 2. Temperamentos Iguales No Estándar ($N$-EDO)
+## 2. Temperamentos Iguales No Estándar (N-EDO)
 
 Para solucionar el problema de la modulación sin resignarse a los defectos armónicos del $12\text{-TET}$, los teóricos e ingenieros recurren a otras divisiones de la octava en $N$ partes iguales ($N\text{-EDO}$):
 
@@ -40,7 +40,7 @@ Para solucionar el problema de la modulación sin resignarse a los defectos arm�
 
 ---
 
-## 3. Matriz de Trade-offs: JI vs. $N$-EDO
+## 3. Matriz de Trade-offs: JI vs. N-EDO
 
 | Criterio de Selección | Afinación Justa (JI) | Temperamentos Iguales ($N$-EDO) |
 | :--- | :--- | :--- |

@@ -31,7 +31,7 @@ El módulo **Doepfer A-147-2 VCDLFO (*Voltage Controlled Delayed LFO*)** reúne 
 
 ---
 
-## 3. LFOs en Cuadratura ($0^\circ, 90^\circ, 180^\circ, 270^\circ$)
+## 3. LFOs en Cuadratura (0°, 90°, 180°, 270°)
 
 Un LFO en cuadratura genera dos o más ondas senoidales idénticas pero desfasadas un cuarto de ciclo ($90^\circ$ o $\pi / 2\text{ rad}$) entre sí:
 

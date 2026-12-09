@@ -25,7 +25,7 @@ $$K_{\text{pitch}} = \frac{1.0\text{ V}}{1200\text{ cents}} \approx 0.0008333\te
 
 ---
 
-## 2. Derivación de Pasos de Voltaje para Sistemas $N$-EDO
+## 2. Derivación de Pasos de Voltaje para Sistemas N-EDO
 
 Para dividir la octava en $N$ intervalos de temperamento igual, el incremento de voltaje por cada grado de la escala ($\Delta V_N$) se calcula directamente dividiendo el voltio completo entre el número de divisiones:
 
