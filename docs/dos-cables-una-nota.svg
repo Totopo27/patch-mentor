@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-labelledby="title desc">
+  <title id="title">Dos cables, una nota</title>
+  <desc id="desc">Detalle del diagrama de voz analógica del manual. El filtro QPAS envía audio al VCA. Una envolvente controla su ganancia. El audio sale del VCA hacia el módulo XOH.</desc>
+  <rect width="1120" height="520" rx="14" fill="#14151b"/>
+  <g font-family="Consolas, monospace" font-size="16">
+    <text x="38" y="40" fill="#bbaaff">01 / LECTURA DE UN PATCH</text>
+    <text x="1082" y="40" text-anchor="end" fill="#c0c2ce">PATCH MENTOR · EURORACK</text>
+  </g>
+  <path d="M38 61H1082 M38 463H1082" stroke="#454652"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="34" y="123" font-size="54" font-weight="700" fill="#f7f5ef">Dos cables, una nota</text>
+    <text x="38" y="163" font-size="24" fill="#c4c6d1">Uno lleva el sonido. El otro decide cuánto se oye.</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M282 255 C357 255 370 294 451 294 m-10 -7 10 7 -10 7" stroke="#f3b66b"/>
+    <path d="M282 380 C360 380 376 336 451 336 m-10 -7 10 7 -10 7" stroke="#73d5c1"/>
+    <path d="M680 314 H827 m-10 -7 10 7 -10 7" stroke="#f3b66b"/>
+  </g>
+  <g stroke-width="1.5">
+    <rect x="38" y="211" width="243" height="88" rx="6" fill="#242126" stroke="#806547"/>
+    <rect x="38" y="336" width="243" height="88" rx="6" fill="#1a2528" stroke="#49776f"/>
+    <rect x="454" y="252" width="226" height="127" rx="6" fill="#26232e" stroke="#a697cc"/>
+    <rect x="830" y="271" width="251" height="88" rx="6" fill="#242126" stroke="#806547"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="15">
+    <text x="57" y="238" fill="#f3b66b">AUDIO / FILTRO</text>
+    <text x="57" y="363" fill="#73d5c1">CV / CONTROL</text>
+    <text x="477" y="281" fill="#bbaaff">AMPLITUD</text>
+    <text x="850" y="298" fill="#f3b66b">AUDIO / SALIDA</text>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f7f5ef" font-size="29" font-weight="600">
+    <text x="56" y="277">QPAS</text><text x="56" y="402">Envolvente</text>
+    <text x="475" y="326" font-size="37">Dual VCA</text><text x="850" y="337">XOH</text>
+  </g>
+  <text x="477" y="354" fill="#c4c6d1" font-family="Segoe UI, Arial, sans-serif" font-size="19">Regula la ganancia</text>
+  <g fill="#c4c6d1" font-family="Consolas, monospace" font-size="15">
+    <text x="38" y="496">DETALLE DEL DIAGRAMA DE VOZ ANALÓGICA</text>
+    <text x="1082" y="496" text-anchor="end">CV = VOLTAJE DE CONTROL</text>
+  </g>
+</svg>
